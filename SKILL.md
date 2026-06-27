@@ -84,7 +84,7 @@ Captcha workflow yang stabil:
 ### D. Isi Laporan Rekening Harian
 
 1. Buka:
-https://sipgn-sipsmo-web.bgn.go.id/AppsMitraKerjasama/UnitLaprek/6a46b7b7-5ef4-4707-9f44-557ea65d0734
+https://sipgn-sipsmo-web.bgn.go.id/ lalu pilih laporan harian di drop down menu pilih saldo va harian 
 2. Klik Tambah Laporan Rekening Harian.
 3. Isi:
 - #up_rek_tanggal = tanggal_wib
